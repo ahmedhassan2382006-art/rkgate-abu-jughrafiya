@@ -2,15 +2,6 @@
  "section": "jughrafiya",
  "books": [
   {
-   "title": "Kitāb Muʿǧam al-buldān, Vierter Band; كتاب معجم البلدان‎‎ الكتاب الرابع",
-   "author": "شهاب الدين أبو عبد الله ياقوت بن عبد الله الحَمَوي; Taʾlīf aš-šaiḫ al-imām Šihāb-ad-Dīn Abī-ʿAbdallāh Yāqūt Ibn-ʿAbdallāh al-Ḥamawī ar-Rūmī al-Baġdādī",
-   "type": "dictionary",
-   "bytes": 2535944,
-   "path": "dictionary/Kitāb Muʿǧam al-buldān, Vierter Band; كتاب معجم البلدان‎‎ الكتاب الرابع.txt",
-   "source_catalog": "https://archive.org/details/20211113_20211113_1126",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب معجم البلدان",
    "author": "",
    "type": "dictionary",
@@ -29,42 +20,6 @@
    "title_source": "filename"
   },
   {
-   "title": "كتاب معجم البلدان",
-   "author": "",
-   "type": "dictionary",
-   "bytes": 2465300,
-   "path": "dictionary/كتاب معجم البلدان (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب معجم البلدان",
-   "author": "",
-   "type": "dictionary",
-   "bytes": 2425996,
-   "path": "dictionary/كتاب معجم البلدان (4).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب معجم البلدان",
-   "author": "",
-   "type": "dictionary",
-   "bytes": 2306296,
-   "path": "dictionary/كتاب معجم البلدان (5).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب معجم البلدان",
-   "author": "",
-   "type": "dictionary",
-   "bytes": 2275296,
-   "path": "dictionary/كتاب معجم البلدان (6).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "معجم البلدان ( 5 أجزاء ) - ياقوت الحموي",
    "author": "Maktbty",
    "type": "dictionary",
@@ -79,24 +34,6 @@
    "type": "dictionary",
    "bytes": 2148501,
    "path": "dictionary/كتاب معجم البلدان (7).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب معجم البلدان",
-   "author": "",
-   "type": "dictionary",
-   "bytes": 2137961,
-   "path": "dictionary/كتاب معجم البلدان (8).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب معجم البلدان",
-   "author": "",
-   "type": "dictionary",
-   "bytes": 2131736,
-   "path": "dictionary/كتاب معجم البلدان (9).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -151,24 +88,6 @@
    "type": "dictionary",
    "bytes": 1227610,
    "path": "dictionary/القاموس الجغرافي للبلاد المصرية من عهد قدماء المصريين إلى سنة 1945.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول من كتاب منجم العمران فى المستدرك على معجم البلدان",
-   "author": "",
-   "type": "dictionary",
-   "bytes": 1182480,
-   "path": "dictionary/الجزء الاول من كتاب منجم العمران فى المستدرك على معجم البلدان.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول من كتاب منجم العمران فى المستدرك على معجم البلدان",
-   "author": "",
-   "type": "dictionary",
-   "bytes": 1177317,
-   "path": "dictionary/الجزء الاول من كتاب منجم العمران فى المستدرك على معجم البلدان (2).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -272,15 +191,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب رحلة ابن بطوطة، المسماة، تحفة النظار فى غرائب ال لاسفار",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1565643,
-   "path": "poetry/كتاب رحلة ابن بطوطة، المسماة، تحفة النظار فى غرائب ال لاسفار.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الامتحان لغة عربية 1 اعدادي ترم 2",
    "author": "",
    "type": "poetry",
@@ -323,15 +233,6 @@
    "bytes": 598394,
    "path": "poetry/كتاب تخليص الابريز فى تلخيص باريز، او، الديوان النفيس بايوان.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-198324",
-   "title_source": "catalog"
-  },
-  {
-   "title": "عالمية الأبجدية العربية وتعريف باللغات التي كتبت بها ( 1)",
-   "author": "",
-   "type": "poetry",
-   "bytes": 593431,
-   "path": "poetry/عالمية الأبجدية العربية وتعريف باللغات التي كتبت بها ( 1).txt",
-   "source_catalog": "https://archive.org/details/1_20190719_20190719_1810",
    "title_source": "catalog"
   },
   {
@@ -443,15 +344,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الخلاصة الصافية فى اصول الجغرافية",
-   "author": "",
-   "type": "poetry",
-   "bytes": 314723,
-   "path": "poetry/الخلاصة الصافية فى اصول الجغرافية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الرحلة الأنورية أنور باشا إلى الأصقاع الحجازية و الشامية محمد كرد علي 417",
    "author": "",
    "type": "poetry",
@@ -477,15 +369,6 @@
    "path": "poetry/القرى المدمرة في فلسطين حتى عام 1952.txt",
    "source_catalog": "https://archive.org/details/1952_20221213",
    "title_source": "catalog"
-  },
-  {
-   "title": "اصول الجغرافيا المناخية",
-   "author": "",
-   "type": "poetry",
-   "bytes": 288556,
-   "path": "poetry/اصول الجغرافيا المناخية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "شاشة 1 رحلة السيدة العجوز",
@@ -569,24 +452,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "استخدام نظم المعلومات الجغرافية لإنشاء أطلس الخرائط الحساسة للمدن الساحلية لما ن 2",
-   "author": "",
-   "type": "poetry",
-   "bytes": 181914,
-   "path": "poetry/استخدام نظم المعلومات الجغرافية لإنشاء أطلس الخرائط الحساسة للمدن الساحلية لما ن 2.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "استخدام نظم المعلومات الجغرافية لإنشاء أطلس الخرائط الحساسة للمدن الساحلية لما ن",
-   "author": "",
-   "type": "poetry",
-   "bytes": 181582,
-   "path": "poetry/استخدام نظم المعلومات الجغرافية لإنشاء أطلس الخرائط الحساسة للمدن الساحلية لما ن.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "المنشآت المائية في بلاد المغرب القديم مدينة تيمقاد انموذجا من 100م 429م",
    "author": "",
    "type": "poetry",
@@ -596,24 +461,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "دليل الحيران في معرفة اسماء الحارات والشوارع وجميع البلدان - dalilalhayra",
-   "author": "",
-   "type": "poetry",
-   "bytes": 174427,
-   "path": "poetry/دليل الحيران في معرفة اسماء الحارات والشوارع وجميع البلدان - dalilalhayra.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب الاكتشافات الجغرافية من القرن الخامس عشر ال سع عشر",
-   "author": "",
-   "type": "poetry",
-   "bytes": 172984,
-   "path": "poetry/كتاب الاكتشافات الجغرافية من القرن الخامس عشر ال سع عشر.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "كتاب الاكتشافات الجغرافية من القرن الخامس عش سع عشر",
    "author": "",
    "type": "poetry",
@@ -621,33 +468,6 @@
    "path": "poetry/كتاب الاكتشافات الجغرافية من القرن الخامس عش سع عشر.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "كتاب الاكتشافات الجغرافية من القرن الخامس عشر ال سع عشر",
-   "author": "",
-   "type": "poetry",
-   "bytes": 172144,
-   "path": "poetry/كتاب الاكتشافات الجغرافية من القرن الخامس عشر ال سع عشر (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "أصفى الموارد في تهذيب نظم الرحلة الحجازية للشيخ الوالد P.d.f كتاب 172",
-   "author": "",
-   "type": "poetry",
-   "bytes": 171584,
-   "path": "poetry/أصفى الموارد في تهذيب نظم الرحلة الحجازية للشيخ الوالد P.d.f كتاب 172.txt",
-   "source_catalog": "https://archive.org/details/0182p.d.f172",
-   "title_source": "catalog"
-  },
-  {
-   "title": "رحلة عبد اللطيف البغدادي الى مصر 1438",
-   "author": "",
-   "type": "poetry",
-   "bytes": 165665,
-   "path": "poetry/رحلة عبد اللطيف البغدادي الى مصر 1438.txt",
-   "source_catalog": "https://archive.org/details/0740pdf1438",
-   "title_source": "catalog"
   },
   {
    "title": "مراجعة دراسات 1 ع ترم 1 ذاكرولي",
@@ -675,15 +495,6 @@
    "path": "poetry/أقاليم الجزيرة العربية بين الكتابات العربية القديمة P.d.f كتاب 234.txt",
    "source_catalog": "https://archive.org/details/0247..p.d.f234",
    "title_source": "catalog"
-  },
-  {
-   "title": "سعاد هادي العمري بغداد كما وصفها السواح الأجانب",
-   "author": "",
-   "type": "poetry",
-   "bytes": 154456,
-   "path": "poetry/سعاد هادي العمري بغداد كما وصفها السواح الأجانب.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "سلسلة سفاري - روايات الأوبئة - أحمد خالد توفيق",
@@ -812,15 +623,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الحفريات الأثرية في جزيرة فيلكا P.d.f كتاب 712",
-   "author": "",
-   "type": "poetry",
-   "bytes": 100381,
-   "path": "poetry/الحفريات الأثرية في جزيرة فيلكا P.d.f كتاب 712.txt",
-   "source_catalog": "https://archive.org/details/0769p.d.f712",
-   "title_source": "catalog"
-  },
-  {
    "title": "فتح القسطنطينية 1453م، نهاية العصور الوسطى وبداية العصور الحديثة زينة إبراهيم حبلي",
    "author": "",
    "type": "poetry",
@@ -854,15 +656,6 @@
    "bytes": 95456,
    "path": "poetry/القراءات برواية قالون عن نافع المدني - دروس 1439هـ.txt",
    "source_catalog": "https://archive.org/details/1439_20230513",
-   "title_source": "catalog"
-  },
-  {
-   "title": "بحث حول السفياني",
-   "author": "حركة أنصار المهدي - أبو هاشم القرشي",
-   "type": "poetry",
-   "bytes": 95048,
-   "path": "poetry/بحث حول السفياني.txt",
-   "source_catalog": "https://archive.org/details/yousoufey10_gmail_20190125_2216",
    "title_source": "catalog"
   },
   {
@@ -911,15 +704,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "التراس ملحمة الفارس الذي اختفى كمال قرور",
-   "author": "",
-   "type": "poetry",
-   "bytes": 86790,
-   "path": "poetry/التراس ملحمة الفارس الذي اختفى كمال قرور.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "مراجعة ليلة الامتحان دراسات 2 ع ترم 1 ذاكرولي",
    "author": "",
    "type": "poetry",
@@ -927,24 +711,6 @@
    "path": "poetry/مراجعة ليلة الامتحان دراسات 2 ع ترم 1 ذاكرولي.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "الخدمات الصحيه فى اليمن P.d.f كتاب 745",
-   "author": "",
-   "type": "poetry",
-   "bytes": 78839,
-   "path": "poetry/الخدمات الصحيه فى اليمن P.d.f كتاب 745.txt",
-   "source_catalog": "https://archive.org/details/0804p.d.f745",
-   "title_source": "catalog"
-  },
-  {
-   "title": "اساسيات اللغة الانجليزية 1",
-   "author": "",
-   "type": "poetry",
-   "bytes": 77938,
-   "path": "poetry/اساسيات اللغة الانجليزية 1.txt",
-   "source_catalog": "https://archive.org/details/1_20200126_20200126_1338",
-   "title_source": "catalog"
   },
   {
    "title": "امتحانات الامتحان دراسات 2 ع ترم 1 2",
@@ -992,15 +758,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "Umm Al-Qura 1928 - 1931: Iss 205",
-   "author": "",
-   "type": "poetry",
-   "bytes": 67948,
-   "path": "poetry/Umm Al-Qura 1928 - 1931 Iss 205.txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1928-1931_205",
-   "title_source": "catalog"
-  },
-  {
    "title": "موسوعة متى وكيف حصل ذلك؟",
    "author": "مكتبة سمير",
    "type": "poetry",
@@ -1035,51 +792,6 @@
    "path": "poetry/جدول الخرائط و الرسومات التي نشرت لغاية 31 ديسمبر سنة 1912 - GadwalAlKhar.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "دراسة اجراءات استقبال الحجاج بمطار الملك عبدالعزيز الدولي بجدة بطرق المحاكاة على الحاسب الآلي لحج 1410هـ بحث",
-   "author": "",
-   "type": "poetry",
-   "bytes": 65256,
-   "path": "poetry/دراسة اجراءات استقبال الحجاج بمطار الملك عبدالعزيز الدولي بجدة بطرق المحاكاة على الحاسب الآلي لحج 1410هـ بحث.txt",
-   "source_catalog": "https://archive.org/details/0711410",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Umm Al-Qura 1928-11-23: Iss 205",
-   "author": "",
-   "type": "poetry",
-   "bytes": 64355,
-   "path": "poetry/Umm Al-Qura 1928-11-23 Iss 205.txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1928-11-23_205",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Umm Al Qura 1928 11 23 Iss 205 - simummalqura",
-   "author": "",
-   "type": "poetry",
-   "bytes": 63919,
-   "path": "poetry/Umm Al Qura 1928 11 23 Iss 205 - simummalqura.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 285",
-   "author": "",
-   "type": "poetry",
-   "bytes": 63833,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 285.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_285",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Umm Al-Qura 1928 - 1931: Iss 280",
-   "author": "",
-   "type": "poetry",
-   "bytes": 59236,
-   "path": "poetry/Umm Al-Qura 1928 - 1931 Iss 280.txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1928-1931_280",
-   "title_source": "catalog"
   },
   {
    "title": "جدول الخرائط والرسومات التى نشرت لغاية 31 مارس سنة 1912",
@@ -1127,15 +839,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "مرحلة المبتدئين مستوى 2. أبو زيد العتيبي -عفا الله عنه",
-   "author": "",
-   "type": "poetry",
-   "bytes": 48152,
-   "path": "poetry/مرحلة المبتدئين مستوى 2. أبو زيد العتيبي -عفا الله عنه.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "Umm Al-Qura 1929-04-05: Iss 224",
    "author": "",
    "type": "poetry",
@@ -1160,42 +863,6 @@
    "bytes": 45191,
    "path": "poetry/Umm Al-Qura 1926 - 1928 Iss 90.txt",
    "source_catalog": "https://archive.org/details/sim_umm-al-qura_1926-1928_90",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 293",
-   "author": "",
-   "type": "poetry",
-   "bytes": 43979,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 293.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_293",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Umm Al-Qura 1928 - 1931: Iss 224",
-   "author": "",
-   "type": "poetry",
-   "bytes": 43796,
-   "path": "poetry/Umm Al-Qura 1928 - 1931 Iss 224.txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1928-1931_224",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 268",
-   "author": "",
-   "type": "poetry",
-   "bytes": 42913,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 268.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_268",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Umm Al-Qura 1926 - 1928: Iss 162",
-   "author": "",
-   "type": "poetry",
-   "bytes": 42761,
-   "path": "poetry/Umm Al-Qura 1926 - 1928 Iss 162.txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1926-1928_162",
    "title_source": "catalog"
   },
   {
@@ -1235,39 +902,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "Umm Al-Qura 1926 - 1928: Iss 161",
-   "author": "",
-   "type": "poetry",
-   "bytes": 42234,
-   "path": "poetry/Umm Al-Qura 1926 - 1928 Iss 161.txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1926-1928_161",
-   "title_source": "catalog"
-  },
-  {
    "title": "Al-Giblah 1919 - 1920: Iss 278",
    "author": "",
    "type": "poetry",
    "bytes": 42023,
    "path": "poetry/Al-Giblah 1919 - 1920 Iss 278.txt",
    "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_278",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 297",
-   "author": "",
-   "type": "poetry",
-   "bytes": 41608,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 297.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_297",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 290",
-   "author": "",
-   "type": "poetry",
-   "bytes": 41180,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 290.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_290",
    "title_source": "catalog"
   },
   {
@@ -1307,30 +947,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "Al-Giblah 1919 - 1920: Iss 264",
-   "author": "",
-   "type": "poetry",
-   "bytes": 39848,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 264.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_264",
-   "title_source": "catalog"
-  },
-  {
    "title": "Al-Giblah 1919 - 1920: Iss 276",
    "author": "",
    "type": "poetry",
    "bytes": 39799,
    "path": "poetry/Al-Giblah 1919 - 1920 Iss 276.txt",
    "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_276",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 267",
-   "author": "",
-   "type": "poetry",
-   "bytes": 39688,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 267.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_267",
    "title_source": "catalog"
   },
   {
@@ -1350,15 +972,6 @@
    "path": "poetry/الحنين إلى الأوطان - هنداوي.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "Umm Al-Qura 1926 - 1928: Iss 161",
-   "author": "",
-   "type": "poetry",
-   "bytes": 39146,
-   "path": "poetry/Umm Al-Qura 1926 - 1928 Iss 161 (2).txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1926-1928_161_0",
-   "title_source": "catalog"
   },
   {
    "title": "Al-Giblah 1919 - 1920: Iss 296",
@@ -1397,39 +1010,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "Al-Giblah 1919 - 1920: Iss 314",
-   "author": "",
-   "type": "poetry",
-   "bytes": 38088,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 314.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_314",
-   "title_source": "catalog"
-  },
-  {
    "title": "مرحلة المبتدئين مستوى 1.أبو زيد العتيبي عفا الله عنه",
    "author": "",
    "type": "poetry",
    "bytes": 38034,
    "path": "poetry/مرحلة المبتدئين مستوى 1.أبو زيد العتيبي عفا الله عنه.txt",
    "source_catalog": "https://archive.org/details/1.compressed_201711",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 281",
-   "author": "",
-   "type": "poetry",
-   "bytes": 38007,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 281.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_281",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 280",
-   "author": "",
-   "type": "poetry",
-   "bytes": 37331,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 280.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_280",
    "title_source": "catalog"
   },
   {
@@ -1451,24 +1037,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "Al-Giblah 1919 - 1920: Iss 316",
-   "author": "",
-   "type": "poetry",
-   "bytes": 36542,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 316.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_316",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 315",
-   "author": "",
-   "type": "poetry",
-   "bytes": 35807,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 315.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_315",
-   "title_source": "catalog"
-  },
-  {
    "title": "Al-Giblah 1919 - 1920: Iss 301",
    "author": "",
    "type": "poetry",
@@ -1484,33 +1052,6 @@
    "bytes": 35418,
    "path": "poetry/Al-Giblah 1919 - 1920 Iss 308.txt",
    "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_308",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 260",
-   "author": "",
-   "type": "poetry",
-   "bytes": 35226,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 260.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_260",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 317",
-   "author": "",
-   "type": "poetry",
-   "bytes": 35151,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 317.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_317",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 304",
-   "author": "",
-   "type": "poetry",
-   "bytes": 34994,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 304.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_304",
    "title_source": "catalog"
   },
   {
@@ -1559,57 +1100,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "Al Giblah 1919 1920 Iss 286 - simalgiblah1",
-   "author": "",
-   "type": "poetry",
-   "bytes": 34057,
-   "path": "poetry/Al Giblah 1919 1920 Iss 286 - simalgiblah1.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 312",
-   "author": "",
-   "type": "poetry",
-   "bytes": 30153,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 312.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_312",
-   "title_source": "catalog"
-  },
-  {
    "title": "تحضير 1 ث ادبي ف 1",
    "author": "",
    "type": "poetry",
    "bytes": 29867,
    "path": "poetry/تحضير 1 ث ادبي ف 1.txt",
    "source_catalog": "https://archive.org/details/11_20190911",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 333",
-   "author": "",
-   "type": "poetry",
-   "bytes": 28826,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 333.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_333",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 322",
-   "author": "",
-   "type": "poetry",
-   "bytes": 28488,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 322.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_322",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 323",
-   "author": "",
-   "type": "poetry",
-   "bytes": 28234,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 323.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_323",
    "title_source": "catalog"
   },
   {
@@ -1640,57 +1136,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "○ 1000 كلمة انكليزية مستخدمة في حياتنا اليومية",
-   "author": "",
-   "type": "poetry",
-   "bytes": 26951,
-   "path": "poetry/○ 1000 كلمة انكليزية مستخدمة في حياتنا اليومية.txt",
-   "source_catalog": "https://archive.org/details/1000_20250204",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 361",
-   "author": "",
-   "type": "poetry",
-   "bytes": 25586,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 361.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_361",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كلمة انكليزية مستخدمة في حياتنا اليومية 3",
-   "author": "",
-   "type": "poetry",
-   "bytes": 24646,
-   "path": "poetry/كلمة انكليزية مستخدمة في حياتنا اليومية 3.txt",
-   "source_catalog": "https://archive.org/details/1000-3_202302",
-   "title_source": "catalog"
-  },
-  {
-   "title": "تعليم القراءة والكتابة بنات المرحلة الابتدائية الصف الأول 1419هـ",
-   "author": "",
-   "type": "poetry",
-   "bytes": 24350,
-   "path": "poetry/تعليم القراءة والكتابة بنات المرحلة الابتدائية الصف الأول 1419هـ.txt",
-   "source_catalog": "https://archive.org/details/1419_20230908",
-   "title_source": "catalog"
-  },
-  {
    "title": "Al-Giblah 1919 - 1920: Iss 356",
    "author": "",
    "type": "poetry",
    "bytes": 23585,
    "path": "poetry/Al-Giblah 1919 - 1920 Iss 356.txt",
    "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_356",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 389",
-   "author": "",
-   "type": "poetry",
-   "bytes": 22742,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 389.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_389",
    "title_source": "catalog"
   },
   {
@@ -1709,42 +1160,6 @@
    "bytes": 21963,
    "path": "poetry/Al-Giblah 1919 - 1920 Iss 397.txt",
    "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_397",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 337",
-   "author": "",
-   "type": "poetry",
-   "bytes": 21528,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 337.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_337",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 369",
-   "author": "",
-   "type": "poetry",
-   "bytes": 21193,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 369.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_369",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 328",
-   "author": "",
-   "type": "poetry",
-   "bytes": 19799,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 328.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_328",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 360",
-   "author": "",
-   "type": "poetry",
-   "bytes": 19695,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 360.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_360",
    "title_source": "catalog"
   },
   {
@@ -1775,57 +1190,12 @@
    "title_source": "filename"
   },
   {
-   "title": "Al-Giblah 1919 - 1920: Iss 329",
-   "author": "",
-   "type": "poetry",
-   "bytes": 18798,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 329.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_329",
-   "title_source": "catalog"
-  },
-  {
    "title": "Al-Giblah 1919 - 1920: Iss 321",
    "author": "",
    "type": "poetry",
    "bytes": 18428,
    "path": "poetry/Al-Giblah 1919 - 1920 Iss 321.txt",
    "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_321",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 324",
-   "author": "",
-   "type": "poetry",
-   "bytes": 18397,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 324.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_324",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 366",
-   "author": "",
-   "type": "poetry",
-   "bytes": 18264,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 366.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_366",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 374",
-   "author": "",
-   "type": "poetry",
-   "bytes": 18205,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 374.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_374",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 388",
-   "author": "",
-   "type": "poetry",
-   "bytes": 17627,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 388.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_388",
    "title_source": "catalog"
   },
   {
@@ -1856,39 +1226,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "Al-Giblah 1919 - 1920: Iss 378",
-   "author": "",
-   "type": "poetry",
-   "bytes": 15711,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 378.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_378",
-   "title_source": "catalog"
-  },
-  {
    "title": "معجم البلدان، نسخة مجلس الشورى الإيراني، ج 1",
    "author": "",
    "type": "poetry",
    "bytes": 15544,
    "path": "poetry/معجم البلدان، نسخة مجلس الشورى الإيراني، ج 1.txt",
    "source_catalog": "https://archive.org/details/1_20200725_20200725_1019",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 354",
-   "author": "",
-   "type": "poetry",
-   "bytes": 15278,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 354.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_354",
-   "title_source": "catalog"
-  },
-  {
-   "title": "غاندى السيرة الذاتية قصة تجاربى مع الحقيقة",
-   "author": "هاشم ابراهيم",
-   "type": "poetry",
-   "bytes": 15117,
-   "path": "poetry/غاندى السيرة الذاتية قصة تجاربى مع الحقيقة.txt",
-   "source_catalog": "https://archive.org/details/033_20250110",
    "title_source": "catalog"
   },
   {
@@ -1910,15 +1253,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "Al-Giblah 1919 - 1920: Iss 396",
-   "author": "",
-   "type": "poetry",
-   "bytes": 13516,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 396.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_396",
-   "title_source": "catalog"
-  },
-  {
    "title": "Al-Giblah 1919 - 1920: Iss 336",
    "author": "",
    "type": "poetry",
@@ -1928,75 +1262,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "Al-Giblah 1919 - 1920: Iss 394",
-   "author": "",
-   "type": "poetry",
-   "bytes": 12866,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 394.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_394",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 387",
-   "author": "",
-   "type": "poetry",
-   "bytes": 12550,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 387.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_387",
-   "title_source": "catalog"
-  },
-  {
    "title": "Al-Giblah 1919 - 1920: Iss 399",
    "author": "",
    "type": "poetry",
    "bytes": 11702,
    "path": "poetry/Al-Giblah 1919 - 1920 Iss 399.txt",
    "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_399",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 319",
-   "author": "",
-   "type": "poetry",
-   "bytes": 11617,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 319.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_319",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 362",
-   "author": "",
-   "type": "poetry",
-   "bytes": 11096,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 362.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_362",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 359",
-   "author": "",
-   "type": "poetry",
-   "bytes": 10316,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 359.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_359",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 384",
-   "author": "",
-   "type": "poetry",
-   "bytes": 9506,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 384.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_384",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 318",
-   "author": "",
-   "type": "poetry",
-   "bytes": 9450,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 318.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_318",
    "title_source": "catalog"
   },
   {
@@ -2018,24 +1289,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "مقررات قسم التاريخ للعام الجامعي 2016م 2017",
-   "author": "",
-   "type": "poetry",
-   "bytes": 9026,
-   "path": "poetry/مقررات قسم التاريخ للعام الجامعي 2016م 2017.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 386",
-   "author": "",
-   "type": "poetry",
-   "bytes": 8750,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 386.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_386",
-   "title_source": "catalog"
-  },
-  {
    "title": "مقررات الجغرافيا للعام الجامعي 2016م 2017",
    "author": "",
    "type": "poetry",
@@ -2043,15 +1296,6 @@
    "path": "poetry/مقررات الجغرافيا للعام الجامعي 2016م 2017.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 370",
-   "author": "",
-   "type": "poetry",
-   "bytes": 8456,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 370.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_370",
-   "title_source": "catalog"
   },
   {
    "title": "Al-Giblah 1919 - 1920: Iss 395",
@@ -2072,39 +1316,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "Al-Giblah 1919 - 1920: Iss 371",
-   "author": "",
-   "type": "poetry",
-   "bytes": 6000,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 371.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_371",
-   "title_source": "catalog"
-  },
-  {
    "title": "Al-Giblah 1919 - 1920: Iss 331",
    "author": "",
    "type": "poetry",
    "bytes": 5963,
    "path": "poetry/Al-Giblah 1919 - 1920 Iss 331.txt",
    "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_331",
-   "title_source": "catalog"
-  },
-  {
-   "title": "تعداد سكان المملكة المصرية 1947 ج 1",
-   "author": "رسمية",
-   "type": "poetry",
-   "bytes": 5406,
-   "path": "poetry/تعداد سكان المملكة المصرية 1947 ج 1.txt",
-   "source_catalog": "https://archive.org/details/1947-1_202611",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 372",
-   "author": "",
-   "type": "poetry",
-   "bytes": 5326,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 372.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_372",
    "title_source": "catalog"
   },
   {
@@ -2171,33 +1388,6 @@
    "title_source": "filename"
   },
   {
-   "title": "كتاب المواعظ والاعتبار بذكر الخطط والاثار المعروف بالخطط",
-   "author": "\"المقريزي، أحمد بن علي\"",
-   "type": "prose",
-   "bytes": 3038495,
-   "path": "prose/كتاب المواعظ والاعتبار بذكر الخطط والاثار المعروف بالخطط.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-108470",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب المواعظ والاعتبار بذكر الخطط والاثار المعروف بالخطط",
-   "author": "\"المقريزي، أحمد بن علي\"",
-   "type": "prose",
-   "bytes": 2880715,
-   "path": "prose/كتاب المواعظ والاعتبار بذكر الخطط والاثار المعروف بالخطط (2).txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-108470",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Kitab Muajama Al Baldan Vol X",
-   "author": "Al Sayyed Mohd Amin Al Khanji",
-   "type": "prose",
-   "bytes": 2373638,
-   "path": "prose/Kitab Muajama Al Baldan Vol X.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.323256",
-   "title_source": "catalog"
-  },
-  {
    "title": "انفو عسكري 1 139",
    "author": "",
    "type": "prose",
@@ -2205,69 +1395,6 @@
    "path": "prose/انفو عسكري 1 139.txt",
    "source_catalog": "https://archive.org/details/1139_20191215_20191215",
    "title_source": "catalog"
-  },
-  {
-   "title": "Manjumah Al Emaraat",
-   "author": "Al Sayyed Mohd Amin Al Khanjy",
-   "type": "prose",
-   "bytes": 2362065,
-   "path": "prose/Manjumah Al Emaraat.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.488544",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Geographisches Wörterbuch;",
-   "author": "Yt ibn 'Abd Allh, al-amaw, 1179?-1229؛ Wüstenfeld, Ferdinand, 1808-1899",
-   "type": "prose",
-   "bytes": 2302002,
-   "path": "prose/Geographisches Wörterbuch;.txt",
-   "source_catalog": "https://archive.org/details/geographischesw01ytib",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الجزء الاول من كتاب منجم العمران فى المستدرك على م لبلدان",
-   "author": "",
-   "type": "prose",
-   "bytes": 2296532,
-   "path": "prose/الجزء الاول من كتاب منجم العمران فى المستدرك على م لبلدان.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول من كتاب منجم العمران فى المستدرك على م لبلدان",
-   "author": "",
-   "type": "prose",
-   "bytes": 2290846,
-   "path": "prose/الجزء الاول من كتاب منجم العمران فى المستدرك على م لبلدان (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول من كتاب منجم العمران فى المستدرك على م لبلدان",
-   "author": "",
-   "type": "prose",
-   "bytes": 2288748,
-   "path": "prose/الجزء الاول من كتاب منجم العمران فى المستدرك على م لبلدان (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول من كتاب منجم العمران فى المستدرك على م لبلدان",
-   "author": "",
-   "type": "prose",
-   "bytes": 2282726,
-   "path": "prose/الجزء الاول من كتاب منجم العمران فى المستدرك على م لبلدان (4).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول من كتاب منجم العمران فى المستدرك على م لبلدان",
-   "author": "",
-   "type": "prose",
-   "bytes": 2275838,
-   "path": "prose/الجزء الاول من كتاب منجم العمران فى المستدرك على م لبلدان (5).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "كتاب رحلة ابن بطوطة، المسماة، تحفة النظار فى غرائ لأسفار",
@@ -2284,15 +1411,6 @@
    "type": "prose",
    "bytes": 2272094,
    "path": "prose/كتاب رحلة ابن بطوطة، المسماة، تحفة النظار فى غرائ لأسفار (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول من كتاب منجم العمران فى المستدرك على م لبلدان",
-   "author": "",
-   "type": "prose",
-   "bytes": 2267858,
-   "path": "prose/الجزء الاول من كتاب منجم العمران فى المستدرك على م لبلدان (6).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -2360,15 +1478,6 @@
    "title_source": "filename"
   },
   {
-   "title": "Talfeeq Ul Akhbar Waqai Balgar O Ta Tar",
-   "author": "Ramzi",
-   "type": "prose",
-   "bytes": 2065949,
-   "path": "prose/Talfeeq Ul Akhbar Waqai Balgar O Ta Tar.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.323080",
-   "title_source": "catalog"
-  },
-  {
    "title": "إلياس شوفاني إسرائيل في خمسين عاما 03",
    "author": "musabaqat.wamaarifa",
    "type": "prose",
@@ -2396,30 +1505,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "الجزء التاسع العشرون من الخطط التوفيقية الجديدة لمص لقديمة",
-   "author": "\"مبارك، علي\"",
-   "type": "prose",
-   "bytes": 1911907,
-   "path": "prose/الجزء التاسع العشرون من الخطط التوفيقية الجديدة لمص لقديمة.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-058690",
-   "title_source": "catalog"
-  },
-  {
    "title": "أ ثر علماء الجزائر في النشاط الفكري و التعلمي بالمغرب الاقصى من القرن 17 الى 19م",
    "author": "",
    "type": "prose",
    "bytes": 1815369,
    "path": "prose/أ ثر علماء الجزائر في النشاط الفكري و التعلمي بالمغرب الاقصى من القرن 17 الى 19م.txt",
    "source_catalog": "https://archive.org/details/17-19_202212",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الرق في بلاد المغرب من الفتح الإسلامي إلى رحيل الفاطميين (ق. 1 4هـ 7 10م",
-   "author": "",
-   "type": "prose",
-   "bytes": 1871532,
-   "path": "prose/الرق في بلاد المغرب من الفتح الإسلامي إلى رحيل الفاطميين (ق. 1 4هـ 7 10م.txt",
-   "source_catalog": "https://archive.org/details/14710_201807",
    "title_source": "catalog"
   },
   {
@@ -2495,47 +1586,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب رحلة ابن بطوطة، المسماة، تحفة النظار فى غرائب ال لاسفار",
-   "author": "",
-   "type": "prose",
-   "bytes": 1609088,
-   "path": "prose/كتاب رحلة ابن بطوطة، المسماة، تحفة النظار فى غرائب ال لاسفار.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب رحلة ابن بطوطة، المسماة، تحفة النظار فى غرائب ال لاسفار",
-   "author": "",
-   "type": "prose",
-   "bytes": 1607849,
-   "path": "prose/كتاب رحلة ابن بطوطة، المسماة، تحفة النظار فى غرائب ال لاسفار (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الفرات الاوسط رحلة وصفية و دراسات تاريخية",
    "author": "",
    "type": "prose",
    "bytes": 1542938,
    "path": "prose/الفرات الاوسط رحلة وصفية و دراسات تاريخية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "المغرب وارض السودان ومصر والاندلس ماخوذة من كت الافاق",
-   "author": "الإدريسي",
-   "type": "prose",
-   "bytes": 1566951,
-   "path": "prose/المغرب وارض السودان ومصر والاندلس ماخوذة من كت الافاق.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-160453",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب رحلة ابن بطوطة، المسماة، تحفة النظار فى غرائب ال لاسفار",
-   "author": "",
-   "type": "prose",
-   "bytes": 1564643,
-   "path": "prose/كتاب رحلة ابن بطوطة، المسماة، تحفة النظار فى غرائب ال لاسفار (3).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -2558,15 +1613,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الشرق الاسلامي والغرب المسيحي - عبر العلاقات بين المدن الإيطالية وشرقي البحر المتوسط -1450-1517م -سمير علي الخادم",
-   "author": "aghiras",
-   "type": "prose",
-   "bytes": 1401250,
-   "path": "prose/الشرق الاسلامي والغرب المسيحي - عبر العلاقات بين المدن الإيطالية وشرقي البحر المتوسط -1450-1517م -سمير علي الخادم.txt",
-   "source_catalog": "https://archive.org/details/1450-1517-1-1989",
-   "title_source": "catalog"
-  },
-  {
    "title": "جنوبا وشرقا ، رحلات ورؤى ، د. محمد المخزنجي",
    "author": "",
    "type": "prose",
@@ -2579,37 +1625,10 @@
    "title": "كتاب الساق على الساق فى ما هو الفارياق، او، ايام وشهو ام",
    "author": "\"الشدياق، أحمد فارس بن يوسف\"",
    "type": "prose",
-   "bytes": 1377157,
-   "path": "prose/كتاب الساق على الساق فى ما هو الفارياق، او، ايام وشهو ام.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-109261",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب الساق على الساق فى ما هو الفارياق، او، ايام وشهو ام",
-   "author": "",
-   "type": "prose",
-   "bytes": 1374301,
-   "path": "prose/كتاب الساق على الساق فى ما هو الفارياق، او، ايام وشهو ام (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب الساق على الساق فى ما هو الفارياق، او، ايام وشهو ام",
-   "author": "\"الشدياق، أحمد فارس بن يوسف\"",
-   "type": "prose",
    "bytes": 1367197,
    "path": "prose/كتاب الساق على الساق فى ما هو الفارياق، او، ايام وشهو ام (3).txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-084608",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب الساق على الساق فى ما هو الفارياق، او، ايام وشهو ام",
-   "author": "",
-   "type": "prose",
-   "bytes": 1366170,
-   "path": "prose/كتاب الساق على الساق فى ما هو الفارياق، او، ايام وشهو ام (4).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "كتاب الساق على الساق فى ما هو الفارياق، او، ايام وشهو ام",
@@ -2720,15 +1739,6 @@
    "title_source": "filename"
   },
   {
-   "title": "كتاب الساق على الساق فى ما هو الفارياق، او، ايام وشهو ام",
-   "author": "\"الشدياق، أحمد فارس بن يوسف\"",
-   "type": "prose",
-   "bytes": 1296442,
-   "path": "prose/كتاب الساق على الساق فى ما هو الفارياق، او، ايام وشهو ام (7).txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-109261",
-   "title_source": "catalog"
-  },
-  {
    "title": "لمعات التنقيح في شرح مشكاة المصابيح",
    "author": "",
    "type": "prose",
@@ -2736,15 +1746,6 @@
    "path": "prose/لمعات التنقيح في شرح مشكاة المصابيح.txt",
    "source_catalog": "https://archive.org/details/09150659_202001",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب الساق على الساق فى ما هو الفارياق، او، ايام وشهو ام",
-   "author": "",
-   "type": "prose",
-   "bytes": 1286199,
-   "path": "prose/كتاب الساق على الساق فى ما هو الفارياق، او، ايام وشهو ام (8).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "كتاب الرحلة المدرسية والمدرسة السيارة فى نهج الهدى",
@@ -2772,15 +1773,6 @@
    "path": "prose/العثمانيون وآل سعود في الأرشيف العثماني 1745 1914 زكريا قورشون.txt",
    "source_catalog": "https://archive.org/details/17451914_201811",
    "title_source": "catalog"
-  },
-  {
-   "title": "إتحاف الأعزة 1-4",
-   "author": "",
-   "type": "prose",
-   "bytes": 1262726,
-   "path": "prose/إتحاف الأعزة 1-4.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "صحيفة التربية",
@@ -2927,24 +1919,6 @@
    "title_source": "filename"
   },
   {
-   "title": "كتاب المسالك والممالك",
-   "author": "",
-   "type": "prose",
-   "bytes": 1163020,
-   "path": "prose/كتاب المسالك والممالك.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الرحلة الحجازيه لولى النعم الحاج عباس حلمى باشا الثانى خديو",
-   "author": "\"البتنوني، محمد لبيب.\"",
-   "type": "prose",
-   "bytes": 1133791,
-   "path": "prose/الرحلة الحجازيه لولى النعم الحاج عباس حلمى باشا الثانى خديو.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-011175",
-   "title_source": "catalog"
-  },
-  {
    "title": "الكنز الثمين لعظماء المصريين",
    "author": "",
    "type": "prose",
@@ -2968,15 +1942,6 @@
    "type": "prose",
    "bytes": 1129489,
    "path": "prose/الرحلة الحجازيه لولى النعم الحاج عباس حلمى باشا الثانى خديو (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الرحلة الحجازيه لولى النعم الحاج عباس حلمى باشا الثانى خديو",
-   "author": "",
-   "type": "prose",
-   "bytes": 1126391,
-   "path": "prose/الرحلة الحجازيه لولى النعم الحاج عباس حلمى باشا الثانى خديو (3).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -3161,15 +2126,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "مختصر كتاب البلدان",
-   "author": "\"ابن الفقيه، أحمد بن محمد\"",
-   "type": "prose",
-   "bytes": 1062236,
-   "path": "prose/مختصر كتاب البلدان.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-010165",
-   "title_source": "catalog"
-  },
-  {
    "title": "الإسلام والتحدي التنصيري في شرق إفريقيا، 1261 1369 هجرية 1844 1950م عمر سالم عمر بابكور",
    "author": "",
    "type": "prose",
@@ -3204,24 +2160,6 @@
    "path": "prose/أوضح المسالك إلى معرفة البلدان والممالك‏ - محمد بن علي البروسوي.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "The travels of Ibn Jubayr",
-   "author": "Ibn Jubayr, Muḥammad ibn Aḥmad, 1145-1217؛ Goeje, M. J. de (Michael Jan), 1836-1909",
-   "type": "prose",
-   "bytes": 1041054,
-   "path": "prose/The travels of Ibn Jubayr.txt",
-   "source_catalog": "https://archive.org/details/travelsibnjubay00goejgoog",
-   "title_source": "catalog"
-  },
-  {
-   "title": "التبيان في تخطيط البلدان - الجزء الأول",
-   "author": "اسماعيل رأفت",
-   "type": "prose",
-   "bytes": 1039066,
-   "path": "prose/التبيان في تخطيط البلدان - الجزء الأول.txt",
-   "source_catalog": "https://archive.org/details/AlTebyanFeyTakhtitAlBeldan01",
-   "title_source": "catalog"
   },
   {
    "title": "اكتشاف المسلمين لأوربا برنارد لويس P.d.f كتاب 244",
@@ -3274,15 +2212,6 @@
    "type": "prose",
    "bytes": 1012106,
    "path": "prose/مرآة الحرمين أو الرحلات الحجازية (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "التبيان فى تخطيط البلدان",
-   "author": "",
-   "type": "prose",
-   "bytes": 989613,
-   "path": "prose/التبيان فى تخطيط البلدان.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -3449,15 +2378,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الإنفجار الماسوني - محمد نمر المدني",
-   "author": "Maktbty",
-   "type": "prose",
-   "bytes": 897920,
-   "path": "prose/الإنفجار الماسوني - محمد نمر المدني.txt",
-   "source_catalog": "https://archive.org/details/01_20200916_20200916",
-   "title_source": "catalog"
-  },
-  {
    "title": "الحركة النقابية في المغرب -ج1- (1919-1942) - ألبير عياش",
    "author": "aghiras",
    "type": "prose",
@@ -3548,15 +2468,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب الانتصار لواسطة عقد الامصار",
-   "author": "\"ابن دقماق، إبراهيم بن محمد\"",
-   "type": "prose",
-   "bytes": 862819,
-   "path": "prose/كتاب الانتصار لواسطة عقد الامصار.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-190200",
-   "title_source": "catalog"
-  },
-  {
    "title": "الرحلة السرية للعقيد الروسي عبد العزيز دولشتين إلى الحجاز سنة 1898 1899م",
    "author": "عبد العزيز دولشتين",
    "type": "prose",
@@ -3564,15 +2475,6 @@
    "path": "prose/الرحلة السرية للعقيد الروسي عبد العزيز دولشتين إلى الحجاز سنة 1898 1899م.txt",
    "source_catalog": "https://archive.org/details/18981899",
    "title_source": "catalog"
-  },
-  {
-   "title": "al Nisbah ilá al mawāḍiʻ wa al buldān. [النسبة الى المواضع والبلدان] - kcajsrarms12",
-   "author": "",
-   "type": "prose",
-   "bytes": 857217,
-   "path": "prose/al Nisbah ilá al mawāḍiʻ wa al buldān. [النسبة الى المواضع والبلدان] - kcajsrarms12.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "رحلة الحبشة من الأستانة الى أديس أبابا -1896- صادق باشا المؤيد المعظم",
@@ -3590,15 +2492,6 @@
    "bytes": 849491,
    "path": "prose/بلاد الشام قبيل الغزو المغولي - علي محمد علي عودة الغامدي.txt",
    "source_catalog": "https://archive.org/details/02_20200901",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الجغرافيا والثورة - ديفيد ليفنجستون",
-   "author": "Maktbty",
-   "type": "prose",
-   "bytes": 848637,
-   "path": "prose/الجغرافيا والثورة - ديفيد ليفنجستون.txt",
-   "source_catalog": "https://archive.org/details/1_20200922_20200922",
    "title_source": "catalog"
   },
   {
@@ -3698,15 +2591,6 @@
    "bytes": 776968,
    "path": "prose/ملوك العرب، او، رحلة فى البلاد العربية تشتمل على مقدمة و.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-066465",
-   "title_source": "catalog"
-  },
-  {
-   "title": "أخبار مجموعة في فتح الأندلس و ذكر أمرائها رحمهم الله و الحروب الواقعة بها بينهم ط 1867 P.d.f كتاب 95",
-   "author": "",
-   "type": "prose",
-   "bytes": 799292,
-   "path": "prose/أخبار مجموعة في فتح الأندلس و ذكر أمرائها رحمهم الله و الحروب الواقعة بها بينهم ط 1867 P.d.f كتاب 95.txt",
-   "source_catalog": "https://archive.org/details/01011867p.d.f95",
    "title_source": "catalog"
   },
   {
@@ -3989,15 +2873,6 @@
    "title_source": "filename"
   },
   {
-   "title": "المدينة والحياه المدنية ج 1",
-   "author": "",
-   "type": "prose",
-   "bytes": 729685,
-   "path": "prose/المدينة والحياه المدنية ج 1.txt",
-   "source_catalog": "https://archive.org/details/1_20210414_202104",
-   "title_source": "catalog"
-  },
-  {
    "title": "الأيدلوجية الصهيونية",
    "author": "",
    "type": "prose",
@@ -4043,15 +2918,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الجغرافيا السياسية في مائة عام جـ 1",
-   "author": "",
-   "type": "prose",
-   "bytes": 713970,
-   "path": "prose/الجغرافيا السياسية في مائة عام جـ 1.txt",
-   "source_catalog": "https://archive.org/details/1_20220821_20220821_0914",
-   "title_source": "catalog"
-  },
-  {
    "title": "الرحالة الأجانب في السودان 1730 ـ 1851",
    "author": "ياسر الهادي حامد",
    "type": "prose",
@@ -4076,24 +2942,6 @@
    "bytes": 649212,
    "path": "prose/آثار العام العربي في العصرين اليوناني والروماني القسم الآسيوي P.d.f كتاب 44.txt",
    "source_catalog": "https://archive.org/details/0044p.d.f44",
-   "title_source": "catalog"
-  },
-  {
-   "title": "السفر الى المؤتمر",
-   "author": "أحمد زكي",
-   "type": "prose",
-   "bytes": 705286,
-   "path": "prose/السفر الى المؤتمر.txt",
-   "source_catalog": "https://archive.org/details/AlSafarIlaAlMoatamar",
-   "title_source": "catalog"
-  },
-  {
-   "title": "مقدمة في أدب الطفل",
-   "author": "عبدالرزاق",
-   "type": "prose",
-   "bytes": 700719,
-   "path": "prose/مقدمة في أدب الطفل.txt",
-   "source_catalog": "https://archive.org/details/1_20240330_20240330_1448",
    "title_source": "catalog"
   },
   {
@@ -4124,29 +2972,11 @@
    "title_source": "filename"
   },
   {
-   "title": "رحلة فى بلاد العربية السعيدة من مصر الى صنعاء",
-   "author": "\"العظم، نزيه مؤيد.\"",
-   "type": "prose",
-   "bytes": 697529,
-   "path": "prose/رحلة فى بلاد العربية السعيدة من مصر الى صنعاء.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-066859",
-   "title_source": "catalog"
-  },
-  {
    "title": "الأمكنة والمياه والجبال والآثار ونحوها المذكورة في الأخبار والآثار - الجزء1 - نصر بن عبد الرحمن الإسكندري",
    "author": "",
    "type": "prose",
    "bytes": 697309,
    "path": "prose/الأمكنة والمياه والجبال والآثار ونحوها المذكورة في الأخبار والآثار - الجزء1 - نصر بن عبد الرحمن الإسكندري.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "رحلة فى بلاد العربية السعيدة من مصر الى صنعاء",
-   "author": "",
-   "type": "prose",
-   "bytes": 696956,
-   "path": "prose/رحلة فى بلاد العربية السعيدة من مصر الى صنعاء (2).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -4196,15 +3026,6 @@
    "title_source": "filename"
   },
   {
-   "title": "وجه تسميه شهر هاى ايران بررسى معانى نامهاى ش ر حاضر",
-   "author": "\"محقق، مهدى.\"",
-   "type": "prose",
-   "bytes": 680008,
-   "path": "prose/وجه تسميه شهر هاى ايران بررسى معانى نامهاى ش ر حاضر.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-306728",
-   "title_source": "catalog"
-  },
-  {
    "title": "مجلة المجمع العلمى العربى",
    "author": "",
    "type": "prose",
@@ -4229,15 +3050,6 @@
    "bytes": 656177,
    "path": "prose/عروبة العلماء المنسوبين الى البلدان الاعجمية في خرسان د.ناجي معروف ج 1.txt",
    "source_catalog": "https://archive.org/details/1_20210515_20210515_0858",
-   "title_source": "catalog"
-  },
-  {
-   "title": "خريدة العجائب وفريدة الغرائب",
-   "author": "سراج الدين أبي حفص عمر بن الوردي",
-   "type": "prose",
-   "bytes": 677880,
-   "path": "prose/خريدة العجائب وفريدة الغرائب.txt",
-   "source_catalog": "https://archive.org/details/kharidatalaagaaeb",
    "title_source": "catalog"
   },
   {
@@ -4358,24 +3170,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "التباين المكاني للخدمات المجتمعية لبلدية الكرادة في مدينة بغداد وليد محمد كاطع أ",
-   "author": "",
-   "type": "prose",
-   "bytes": 634437,
-   "path": "prose/التباين المكاني للخدمات المجتمعية لبلدية الكرادة في مدينة بغداد وليد محمد كاطع أ.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "خريدة العجائب و فريدة الغرائب الجامع لما هو اطرف ال قد درر",
-   "author": "\"ابن الوردي، عمر بن مظفر\"",
-   "type": "prose",
-   "bytes": 634089,
-   "path": "prose/خريدة العجائب و فريدة الغرائب الجامع لما هو اطرف ال قد درر.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-198401",
-   "title_source": "catalog"
-  },
-  {
    "title": "مجلة المجمع العلمى العربى",
    "author": "",
    "type": "prose",
@@ -4418,15 +3212,6 @@
    "bytes": 538910,
    "path": "prose/الحركات التبشيرية في المغرب الأقصى كتاب.txt",
    "source_catalog": "https://archive.org/details/0876Pdf_20180405",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الدليل العصرى للقطر المصرى تقويم ودليل ادبى علمى تجارى",
-   "author": "\"جودت، صالح\"",
-   "type": "prose",
-   "bytes": 611286,
-   "path": "prose/الدليل العصرى للقطر المصرى تقويم ودليل ادبى علمى تجارى.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-155542",
    "title_source": "catalog"
   },
   {
@@ -4517,15 +3302,6 @@
    "bytes": 581378,
    "path": "prose/تيسير خلف وصف فلسطين أواخر أيام العثمانيين 1898 1916 رحلات ومذكرات.txt",
    "source_catalog": "https://archive.org/details/1898-1916",
-   "title_source": "catalog"
-  },
-  {
-   "title": "تاريخ الفيوم و بلاده",
-   "author": "\"النابلسي، عثمان بن إبراهيم\"",
-   "type": "prose",
-   "bytes": 577995,
-   "path": "prose/تاريخ الفيوم و بلاده.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-210530",
    "title_source": "catalog"
   },
   {
@@ -4748,46 +3524,10 @@
    "title": "الرحلة الجوية فى المركبة الهوائية وهى رحلة من شرق اثة رج",
    "author": "",
    "type": "prose",
-   "bytes": 545940,
-   "path": "prose/الرحلة الجوية فى المركبة الهوائية وهى رحلة من شرق اثة رج (4).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب التحفة السنية بأسماء البلاد المصرية",
-   "author": "\"ابن الجيعان، يحيى بن شاكر\"",
-   "type": "prose",
-   "bytes": 545611,
-   "path": "prose/كتاب التحفة السنية بأسماء البلاد المصرية.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-064102",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الرحلة الجوية فى المركبة الهوائية وهى رحلة من شرق اثة رج",
-   "author": "",
-   "type": "prose",
    "bytes": 545030,
    "path": "prose/الرحلة الجوية فى المركبة الهوائية وهى رحلة من شرق اثة رج (5).txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "الدراسة الأولية في الجغرافيا الطبيعية P.d.f كتاب 776",
-   "author": "",
-   "type": "prose",
-   "bytes": 541725,
-   "path": "prose/الدراسة الأولية في الجغرافيا الطبيعية P.d.f كتاب 776.txt",
-   "source_catalog": "https://archive.org/details/0839p.d.f776",
-   "title_source": "catalog"
-  },
-  {
-   "title": "آثار طرابلس الغرب دليل اثري و تاريخي لما قبل العصر الإسلامي لهنيز 00",
-   "author": "",
-   "type": "prose",
-   "bytes": 540281,
-   "path": "prose/آثار طرابلس الغرب دليل اثري و تاريخي لما قبل العصر الإسلامي لهنيز 00.txt",
-   "source_catalog": "https://archive.org/details/00_20240120_20240120_0933",
-   "title_source": "catalog"
   },
   {
    "title": "إسرائيل الحرب الدائمة، إجتياح لبنان 1982. تأليف محمد خواجة، تقديم نبيه بري",
@@ -4814,15 +3554,6 @@
    "bytes": 534810,
    "path": "prose/الجغرافيا السياسية والاقتصادية والسكانية للعالم المعاصر لعدنان السيد حسين P.d.f كتاب 606.txt",
    "source_catalog": "https://archive.org/details/0659p.d.f606",
-   "title_source": "catalog"
-  },
-  {
-   "title": "التباين المكاني للتركيب العمري والنوعي لسكان محافظة بغداد لعامي ( 1997 2018) قحطان عدنان مهلهل رسالة ماجستير 2021م",
-   "author": "د. الصويدق",
-   "type": "prose",
-   "bytes": 532896,
-   "path": "prose/التباين المكاني للتركيب العمري والنوعي لسكان محافظة بغداد لعامي ( 1997 2018) قحطان عدنان مهلهل رسالة ماجستير 2021م.txt",
-   "source_catalog": "https://archive.org/details/1997-2018-2021",
    "title_source": "catalog"
   },
   {
@@ -4860,15 +3591,6 @@
    "path": "prose/Al hamdani's Geographie der Arabischen Halbinsel.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-154904",
    "title_source": "catalog"
-  },
-  {
-   "title": "مطلع الايناس فى رحلة العباس وهى الرحلة التاريخي ى وقعد",
-   "author": "",
-   "type": "prose",
-   "bytes": 521923,
-   "path": "prose/مطلع الايناس فى رحلة العباس وهى الرحلة التاريخي ى وقعد.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "Al hamdani's Geographie der Arabischen Halbinsel",
@@ -4922,15 +3644,6 @@
    "bytes": 512447,
    "path": "prose/الجغرافيا العامة موضوعات مختارة لأحمد إسماعيل P.d.f كتاب 608.txt",
    "source_catalog": "https://archive.org/details/0661p.d.f608",
-   "title_source": "catalog"
-  },
-  {
-   "title": "مشاهدات سائح فى الممالك الاوربية",
-   "author": "\"أبو العيون، عبد الوهاب.\"",
-   "type": "prose",
-   "bytes": 511940,
-   "path": "prose/مشاهدات سائح فى الممالك الاوربية.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-154486",
    "title_source": "catalog"
   },
   {
@@ -5015,15 +3728,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الحروب الصليبية دراسات تاريخية و نقدية عوض P.d.f كتاب 688",
-   "author": "",
-   "type": "prose",
-   "bytes": 497809,
-   "path": "prose/الحروب الصليبية دراسات تاريخية و نقدية عوض P.d.f كتاب 688.txt",
-   "source_catalog": "https://archive.org/details/0744p.d.f688",
-   "title_source": "catalog"
-  },
-  {
    "title": "شادي الشماوي 14 برنامج الحزب الشيوعي الإيراني ( الماركسي اللينيني الماوي) 2000",
    "author": "",
    "type": "prose",
@@ -5096,15 +3800,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الرحلة الفليارية بالمملكة التونسية Al-riḥlaẗ al-Falliyāriyyaẗ bi-al-Mamlakaẗ al-Tūnisiyyaẗ",
-   "author": "",
-   "type": "prose",
-   "bytes": 493942,
-   "path": "prose/الرحلة الفليارية بالمملكة التونسية Al-riḥlaẗ al-Falliyāriyyaẗ bi-al-Mamlakaẗ al-Tūnisiyyaẗ (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الاستشرلق الاستشراق والوعي السالب لخيري منصور كتاب",
    "author": "",
    "type": "prose",
@@ -5129,15 +3824,6 @@
    "bytes": 481205,
    "path": "prose/البحر الأحمر في الاستراتيجيا العثمانية 1517 1801كمال محمود & المركز.txt",
    "source_catalog": "https://archive.org/details/1517-1801",
-   "title_source": "catalog"
-  },
-  {
-   "title": "شاشة 1 الموتى يتحدثون أيضا وللجثث رأي آخر",
-   "author": "",
-   "type": "prose",
-   "bytes": 489976,
-   "path": "prose/شاشة 1 الموتى يتحدثون أيضا وللجثث رأي آخر.txt",
-   "source_catalog": "https://archive.org/details/1_20240409_20240409_1947",
    "title_source": "catalog"
   },
   {
@@ -5202,15 +3888,6 @@
    "path": "prose/الرحلة اليابانية (2).txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "كتاب العقود الدرية فى تاريخ المملكة السورية",
-   "author": "إلياس مطر",
-   "type": "prose",
-   "bytes": 478249,
-   "path": "prose/كتاب العقود الدرية فى تاريخ المملكة السورية.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-146438",
-   "title_source": "catalog"
   },
   {
    "title": "كتاب العقود الدرية فى تاريخ المملكة السورية",
@@ -5321,15 +3998,6 @@
    "title_source": "filename"
   },
   {
-   "title": "المسالك والدروب وأثرها في تفعيل الحركة التجارية والثقافية في المغرب الاسلامي",
-   "author": "",
-   "type": "prose",
-   "bytes": 465630,
-   "path": "prose/المسالك والدروب وأثرها في تفعيل الحركة التجارية والثقافية في المغرب الاسلامي.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "تاريخ صيدا يحوى تاريخها وسائر شوؤنها منذ عمرانها الى وقتنا",
    "author": "",
    "type": "prose",
@@ -5346,15 +4014,6 @@
    "path": "prose/البحث الجغرافي P.d.f كتاب 418.txt",
    "source_catalog": "https://archive.org/details/0443p.d.f418",
    "title_source": "catalog"
-  },
-  {
-   "title": "تاريخ صيدا يحوى تاريخها وسائر شوؤنها منذ عمرانها الى وقتنا",
-   "author": "",
-   "type": "prose",
-   "bytes": 458879,
-   "path": "prose/تاريخ صيدا يحوى تاريخها وسائر شوؤنها منذ عمرانها الى وقتنا (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "تحليل مستويات الإنجاب في محافظة الأنبار للمدة من ( 1997 – 2020) ميعاد سعيد مخلف عبد الله القيسي رسالة ماجستير 2021م",
@@ -5393,15 +4052,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "تاريخ صيدا يحوى تاريخها وسائر شوؤنها منذ عمرانها ال Saida",
-   "author": "",
-   "type": "prose",
-   "bytes": 446666,
-   "path": "prose/تاريخ صيدا يحوى تاريخها وسائر شوؤنها منذ عمرانها ال Saida (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الرحلة إلى المدينة المنورة P.d.f كتاب 846",
    "author": "",
    "type": "prose",
@@ -5420,15 +4070,6 @@
    "title_source": "filename"
   },
   {
-   "title": "كتاب الرحلة المدرسية والمدرسة السيارة فى نهج الهدى",
-   "author": "\"بلاغى، محمد جواد\"",
-   "type": "prose",
-   "bytes": 439237,
-   "path": "prose/كتاب الرحلة المدرسية والمدرسة السيارة فى نهج الهدى (2).txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-028239",
-   "title_source": "catalog"
-  },
-  {
    "title": "القضايا الكبرى مالك بن الحاج عمر بن الخضر بن نبي Z كتاب",
    "author": "",
    "type": "prose",
@@ -5445,15 +4086,6 @@
    "path": "prose/الحاجية من ثلاث رحلات في البلاد الليبية 00.txt",
    "source_catalog": "https://archive.org/details/00_20240120_20240120_1531",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب الرحلة المدرسية والمدرسة السيارة فى نهج الهدى",
-   "author": "",
-   "type": "prose",
-   "bytes": 436499,
-   "path": "prose/كتاب الرحلة المدرسية والمدرسة السيارة فى نهج الهدى (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "كتاب ابن بطوطة وصناعة أدب الرحلة",
@@ -5501,15 +4133,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب الرحلة المدرسية والمدرسة السيارة فى نهج الهدى",
-   "author": "",
-   "type": "prose",
-   "bytes": 433229,
-   "path": "prose/كتاب الرحلة المدرسية والمدرسة السيارة فى نهج الهدى (4).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "أديان ومعتقدات العرب قبل الإسلام كتاب",
    "author": "",
    "type": "prose",
@@ -5552,15 +4175,6 @@
    "bytes": 424731,
    "path": "prose/كتاب صيغة مصورة الاستشراق والدراسات الإسلامية ـ أ.د عبد القهار العاني.txt",
    "source_catalog": "https://archive.org/details/0354.",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب التفسرة اى الاستدلال باحوال البول على المرض",
-   "author": "\"عيسى، أحمد\"",
-   "type": "prose",
-   "bytes": 417348,
-   "path": "prose/كتاب التفسرة اى الاستدلال باحوال البول على المرض.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-071819",
    "title_source": "catalog"
   },
   {
@@ -5618,15 +4232,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب الرحلة المدرسية والمدرسة السيارة فى نهج الهدى",
-   "author": "\"بلاغى، محمد جواد\"",
-   "type": "prose",
-   "bytes": 411066,
-   "path": "prose/كتاب الرحلة المدرسية والمدرسة السيارة فى نهج الهدى (5).txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-028239",
-   "title_source": "catalog"
-  },
-  {
    "title": "الجغرافيا الطبيعية للصف الخامس الادبي",
    "author": "",
    "type": "prose",
@@ -5642,42 +4247,6 @@
    "bytes": 401133,
    "path": "prose/رحلة الوزير في إفتكاك الأسير 1690 1691م.txt",
    "source_catalog": "https://archive.org/details/1690-1691",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب الرحلة المدرسية والمدرسة السيارة فى نهج الهدى",
-   "author": "",
-   "type": "prose",
-   "bytes": 408335,
-   "path": "prose/كتاب الرحلة المدرسية والمدرسة السيارة فى نهج الهدى (6).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "رحلة الأمير ردولف إلى الشرق ج 2",
-   "author": "",
-   "type": "prose",
-   "bytes": 408313,
-   "path": "prose/رحلة الأمير ردولف إلى الشرق ج 2.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "سقوط غرناطة ومأسات الأندلسيين 1492-1610م - جمال يحياوي",
-   "author": "aghiras",
-   "type": "prose",
-   "bytes": 404001,
-   "path": "prose/سقوط غرناطة ومأسات الأندلسيين 1492-1610م - جمال يحياوي.txt",
-   "source_catalog": "https://archive.org/details/1492-1610",
-   "title_source": "catalog"
-  },
-  {
-   "title": "سقوط غرناطة ومأساة الأندلسيين 1492 هـ 1610 م جمال يحياوي",
-   "author": "aghiras",
-   "type": "prose",
-   "bytes": 403373,
-   "path": "prose/سقوط غرناطة ومأساة الأندلسيين 1492 هـ 1610 م جمال يحياوي.txt",
-   "source_catalog": "https://archive.org/details/14921610",
    "title_source": "catalog"
   },
   {
@@ -5804,15 +4373,6 @@
    "bytes": 382167,
    "path": "prose/رحلة ديللا فاليه إلى العراق القرن 17.txt",
    "source_catalog": "https://archive.org/details/17_20221225_20221225",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب العالم الانكليزى",
-   "author": "\"كنعان، بشارة.\"",
-   "type": "prose",
-   "bytes": 379961,
-   "path": "prose/كتاب العالم الانكليزى.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-137836",
    "title_source": "catalog"
   },
   {
@@ -5967,15 +4527,6 @@
    "path": "prose/مقدمة المؤلف والاسباب الباعثة على تاليفه - ابن خلدون.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "رحلة الأمير ردولف إلى الشرق ج 1",
-   "author": "",
-   "type": "prose",
-   "bytes": 364491,
-   "path": "prose/رحلة الأمير ردولف إلى الشرق ج 1.txt",
-   "source_catalog": "https://archive.org/details/1_20200917_20200917_2053",
-   "title_source": "catalog"
   },
   {
    "title": "كتاب تنبيه الغافلين وإرشاد الجاهلين",
@@ -6167,15 +4718,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "اللطائف الاصبهانية والمنن التوفيقية فى رحلة الحاج باب فارسية",
-   "author": "",
-   "type": "prose",
-   "bytes": 335386,
-   "path": "prose/اللطائف الاصبهانية والمنن التوفيقية فى رحلة الحاج باب فارسية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "مجاهل افريقية",
    "author": "",
    "type": "prose",
@@ -6201,15 +4743,6 @@
    "path": "prose/إطلالة على نهاية العالم الجنوني لمحمد ناصر العبودي P.d.f كتاب 191.txt",
    "source_catalog": "https://archive.org/details/0201p.d.f191",
    "title_source": "catalog"
-  },
-  {
-   "title": "مجاهل افريقية",
-   "author": "",
-   "type": "prose",
-   "bytes": 333603,
-   "path": "prose/مجاهل افريقية (8).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "آل سعود دراسة في تاريخ الدولة السعودية الويس موسيل P.d.f كتاب 248",
@@ -6255,15 +4788,6 @@
    "path": "prose/الجغرافيا النباتية P.d.f كتاب 610.txt",
    "source_catalog": "https://archive.org/details/0663p.d.f610",
    "title_source": "catalog"
-  },
-  {
-   "title": "مجاهل افريقية",
-   "author": "",
-   "type": "prose",
-   "bytes": 327472,
-   "path": "prose/مجاهل افريقية (10).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "رحلات كندا واسبانيا",
@@ -6329,15 +4853,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الاتجاه العام لموجات الحر والبرد في محافظات بابل وكربلاء والنجف للمدة 1998 2019م بان فالح مهدي التميمي رسالة ماجستير 2021م",
-   "author": "",
-   "type": "prose",
-   "bytes": 314468,
-   "path": "prose/الاتجاه العام لموجات الحر والبرد في محافظات بابل وكربلاء والنجف للمدة 1998 2019م بان فالح مهدي التميمي رسالة ماجستير 202.txt",
-   "source_catalog": "https://archive.org/details/1998-2019-2021",
-   "title_source": "catalog"
-  },
-  {
    "title": "نجد الشمالي (رحلة من القدس إلى عنيزة في القصيم عام 1864م – 1280هـ",
    "author": "كارلو كلاوديو جوارماني",
    "type": "prose",
@@ -6370,15 +4885,6 @@
    "type": "prose",
    "bytes": 308264,
    "path": "prose/اليابان بدون نقاب.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "نخبة من سفرة البطريرك مكاريوس الحلبي",
-   "author": "",
-   "type": "prose",
-   "bytes": 306907,
-   "path": "prose/نخبة من سفرة البطريرك مكاريوس الحلبي.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -6482,15 +4988,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الرحالة و الكشف الجغرافي في ليبيا 00",
-   "author": "",
-   "type": "prose",
-   "bytes": 295755,
-   "path": "prose/الرحالة و الكشف الجغرافي في ليبيا 00.txt",
-   "source_catalog": "https://archive.org/details/00_20240120_20240120_1728",
-   "title_source": "catalog"
-  },
-  {
    "title": "الرحلات لشوقي ضيف P.d.f كتاب 838",
    "author": "",
    "type": "prose",
@@ -6525,15 +5022,6 @@
    "path": "prose/أثر الشرق الإسلامي في الفكر الأوربي خلال الحروب الصليبية عبد الله الربيعي كتاب.txt",
    "source_catalog": "https://archive.org/details/0056Pdf_201804",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب البلدان",
-   "author": "",
-   "type": "prose",
-   "bytes": 291040,
-   "path": "prose/كتاب البلدان (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "نابوليون صح نابليون الاول، او، النسر الاعظم",
@@ -6707,15 +5195,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "almetwlwjea-alewnaneh-jre-ar PTIFF",
-   "author": "",
-   "type": "prose",
-   "bytes": 270492,
-   "path": "prose/almetwlwjea-alewnaneh-jre-ar PTIFF.txt",
-   "source_catalog": "https://archive.org/details/199almetwlwjea-alewnaneh-jre-ar_PTIFF",
-   "title_source": "catalog"
-  },
-  {
    "title": "تطوير التعليم الجامعى العربى دراسة حقلية",
    "author": "",
    "type": "prose",
@@ -6794,15 +5273,6 @@
    "bytes": 257203,
    "path": "prose/الكتاب الأحمر رحلاتي في خريف الحلم السوفييتي ليوسف القعيد 0.txt",
    "source_catalog": "https://archive.org/details/0_20240125_20240125_1855",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Bimaza Taqaddum Al Garbiyyon",
-   "author": "Mohammad Ali Ibraheem Luqman Al Adni",
-   "type": "prose",
-   "bytes": 256778,
-   "path": "prose/Bimaza Taqaddum Al Garbiyyon.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.432503",
    "title_source": "catalog"
   },
   {
@@ -6887,38 +5357,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "العمليات البحرية البريطانية ضد اليمن إبان الحكم التركي 1914-1919م - جون بولودري",
-   "author": "aghiras",
-   "type": "prose",
-   "bytes": 244115,
-   "path": "prose/العمليات البحرية البريطانية ضد اليمن إبان الحكم التركي 1914-1919م - جون بولودري.txt",
-   "source_catalog": "https://archive.org/details/1914-1919-.",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الرحلة المحسنية والسياحة الهاشمية الى الديار الشامية والمصرية",
-   "author": "\"أبو طبيخ، محسن.\"",
-   "type": "prose",
-   "bytes": 243978,
-   "path": "prose/الرحلة المحسنية والسياحة الهاشمية الى الديار الشامية والمصرية.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-086210",
-   "title_source": "catalog"
-  },
-  {
    "title": "محمد سليم العوا غزة المقاومة والممانعة ديسمبر 2008 يناير 2009",
    "author": "",
    "type": "prose",
    "bytes": 243877,
    "path": "prose/محمد سليم العوا غزة المقاومة والممانعة ديسمبر 2008 يناير 2009.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الرحلة المحسنية والسياحة الهاشمية الى الديار الشامية والمصرية",
-   "author": "",
-   "type": "prose",
-   "bytes": 240720,
-   "path": "prose/الرحلة المحسنية والسياحة الهاشمية الى الديار الشامية والمصرية (2).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -6941,15 +5384,6 @@
    "title_source": "filename"
   },
   {
-   "title": "كتاب مصر والجغرافيا وهو خلاصة تاريخية عن الاعمال الجغرافية",
-   "author": "",
-   "type": "prose",
-   "bytes": 235216,
-   "path": "prose/كتاب مصر والجغرافيا وهو خلاصة تاريخية عن الاعمال الجغرافية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "يبل54لارلبغلار",
    "author": "",
    "type": "prose",
@@ -6966,15 +5400,6 @@
    "path": "prose/altfl-fy-mrhlh-ma-qbl-alm-alt-ar PTIFF.txt",
    "source_catalog": "https://archive.org/details/159altfl-fy-mrhlh-ma-qbl-alm-alt-ar_PTIFF",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب مصر والجغرافيا وهو خلاصة تاريخية عن الاعمال الجغ المحمد",
-   "author": "",
-   "type": "prose",
-   "bytes": 234037,
-   "path": "prose/كتاب مصر والجغرافيا وهو خلاصة تاريخية عن الاعمال الجغ المحمد.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "ابن بطوطة في العالم الإسلامي لإبراهيم العدوي P.d.f كتاب 17",
@@ -7076,15 +5501,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "محافظة كربلاء بين التراث والمعاصرة دليل سياحى",
-   "author": "\"محافظة كربلاء، الادارة المحلية\"",
-   "type": "prose",
-   "bytes": 216687,
-   "path": "prose/محافظة كربلاء بين التراث والمعاصرة دليل سياحى.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-190203",
-   "title_source": "catalog"
-  },
-  {
    "title": "الحرم القدسي الشريف - دراسة تاريخية فنية معمارية - خالد عزب وشيماء السايح",
    "author": "",
    "type": "prose",
@@ -7092,15 +5508,6 @@
    "path": "prose/الحرم القدسي الشريف - دراسة تاريخية فنية معمارية - خالد عزب وشيماء السايح.txt",
    "source_catalog": "https://archive.org/details/12isart",
    "title_source": "catalog"
-  },
-  {
-   "title": "محافظة كربلاء بين التراث والمعاصرة دليل سياحى",
-   "author": "",
-   "type": "prose",
-   "bytes": 216182,
-   "path": "prose/محافظة كربلاء بين التراث والمعاصرة دليل سياحى (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الدرعية قاعدة الدولة السعودية الأولى P.d.f كتاب 787",
@@ -7155,15 +5562,6 @@
    "path": "prose/رحلة سمو الامير محمد على باشا فى جنوب افريقيا (2).txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-073551",
    "title_source": "catalog"
-  },
-  {
-   "title": "رحلة إسماعيل في جميع محافظات و عواصم القطر المصري - RihletIsmael",
-   "author": "",
-   "type": "prose",
-   "bytes": 211310,
-   "path": "prose/رحلة إسماعيل في جميع محافظات و عواصم القطر المصري - RihletIsmael.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الدرعية قاعدة الدولة السعودية الأولى لمحمد فهد العيسى P.d.f كتاب 786",
@@ -7328,15 +5726,6 @@
    "title_source": "filename"
   },
   {
-   "title": "التهاني البلدية في المحامد الخالدية",
-   "author": "جريدة لسان الحال",
-   "type": "prose",
-   "bytes": 178459,
-   "path": "prose/التهاني البلدية في المحامد الخالدية.txt",
-   "source_catalog": "https://archive.org/details/AlTahanyAlBaladeya",
-   "title_source": "catalog"
-  },
-  {
    "title": "مختصر التجانية للدكتور ال دخيل الله",
    "author": "",
    "type": "prose",
@@ -7355,33 +5744,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب الاكتشافات الجغرافية من القرن الخامس عشر ال سع عشر",
-   "author": "",
-   "type": "prose",
-   "bytes": 174917,
-   "path": "prose/كتاب الاكتشافات الجغرافية من القرن الخامس عشر ال سع عشر.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب الاكتشافات الجغرافية من القرن الخامس عش سع عشر",
-   "author": "",
-   "type": "prose",
-   "bytes": 174518,
-   "path": "prose/كتاب الاكتشافات الجغرافية من القرن الخامس عش سع عشر.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "التهاني البلدية في المحامد الخالدية",
-   "author": "جريدة لسان الحال",
-   "type": "prose",
-   "bytes": 174508,
-   "path": "prose/التهاني البلدية في المحامد الخالدية (2).txt",
-   "source_catalog": "https://archive.org/details/AlTahanyAlBaladeya",
-   "title_source": "catalog"
-  },
-  {
    "title": "مصر القديمة",
    "author": "",
    "type": "prose",
@@ -7389,15 +5751,6 @@
    "path": "prose/مصر القديمة.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "الاكتشافات الجغرافية من القرن 15 إلى 19 P.d.f كتاب 339",
-   "author": "",
-   "type": "prose",
-   "bytes": 172516,
-   "path": "prose/الاكتشافات الجغرافية من القرن 15 إلى 19 P.d.f كتاب 339.txt",
-   "source_catalog": "https://archive.org/details/03601519p.d.f339",
-   "title_source": "catalog"
   },
   {
    "title": "كتاب الاكتشافات الجغرافية من القرن الخامس عش سع عشر",
@@ -7460,15 +5813,6 @@
    "bytes": 166876,
    "path": "prose/jdhwr-alalmaneh-aljdhwr-al-frj-ar PTIFF.txt",
    "source_catalog": "https://archive.org/details/136jdhwr-alalmaneh-aljdhwr-al-frj-ar_PTIFF",
-   "title_source": "catalog"
-  },
-  {
-   "title": "محمد كامل الخطيب أحمد زكي, رحلة الى الاندلس 1893",
-   "author": "أبوعبدو البغل",
-   "type": "prose",
-   "bytes": 166676,
-   "path": "prose/محمد كامل الخطيب أحمد زكي, رحلة الى الاندلس 1893.txt",
-   "source_catalog": "https://archive.org/details/1893_20230910",
    "title_source": "catalog"
   },
   {
@@ -7632,15 +5976,6 @@
    "path": "prose/الخصوصية الأندلسية وأصولها الجغرافية عبادة رضا كحيلة P.d.f كتاب 748.txt",
    "source_catalog": "https://archive.org/details/0808p.d.f748",
    "title_source": "catalog"
-  },
-  {
-   "title": "تصورات البحر الابيض المتوسط",
-   "author": "",
-   "type": "prose",
-   "bytes": 140128,
-   "path": "prose/تصورات البحر الابيض المتوسط (4).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "شاشة 1 لغز الخريطة العجيبة عصمت والي",
@@ -7841,15 +6176,6 @@
    "title_source": "filename"
   },
   {
-   "title": "حاوية الاختصار في أصول علم البحار - ابن ماجد",
-   "author": "",
-   "type": "prose",
-   "bytes": 113537,
-   "path": "prose/حاوية الاختصار في أصول علم البحار - ابن ماجد.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "التفسير الصوفي الاشاري للقرآن الكريم، منهج الاستنباط والدلالة الجديدة ـ دـ حسين علي عكاش[ 1] كتاب",
    "author": "",
    "type": "prose",
@@ -7958,15 +6284,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الخرائط التاريخية",
-   "author": "\"صالح، احمد.\"",
-   "type": "prose",
-   "bytes": 101568,
-   "path": "prose/الخرائط التاريخية.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-198322",
-   "title_source": "catalog"
-  },
-  {
    "title": "الأسئلة الشفوية المستخدمة في تدريس الجغرافيا في المرحلة الثانوية بمصر لفارعة حسن سليمان P.d.f كتاب 313",
    "author": "",
    "type": "prose",
@@ -8018,15 +6335,6 @@
    "bytes": 93661,
    "path": "prose/alkhreth-alqwmeh-almqtrhh-abw-ar PTIFF.txt",
    "source_catalog": "https://archive.org/details/146alkhreth-alqwmeh-almqtrhh-abw-ar_PTIFF",
-   "title_source": "catalog"
-  },
-  {
-   "title": "وضوح البرهان فى فضائل ومزايا حلوان",
-   "author": "\"عبد العزيز، احمد.\"",
-   "type": "prose",
-   "bytes": 93575,
-   "path": "prose/وضوح البرهان فى فضائل ومزايا حلوان.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-200226",
    "title_source": "catalog"
   },
   {
@@ -8127,15 +6435,6 @@
    "path": "prose/مجلة الهلال 9 2.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "الأصول التاريخية للهجرة المغربية إلى فرنسا مابين 1910 و 1963",
-   "author": "",
-   "type": "prose",
-   "bytes": 79170,
-   "path": "prose/الأصول التاريخية للهجرة المغربية إلى فرنسا مابين 1910 و 1963.txt",
-   "source_catalog": "https://archive.org/details/1910-1963",
-   "title_source": "catalog"
   },
   {
    "title": "المساحة الجيولوجية المصرية فى 100 عام",
@@ -8273,15 +6572,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الحروب الصليبية قلعة المرقب ودورها العسكري في عصر الحروب الصليبية P.d.f كتاب 682",
-   "author": "",
-   "type": "prose",
-   "bytes": 65417,
-   "path": "prose/الحروب الصليبية قلعة المرقب ودورها العسكري في عصر الحروب الصليبية P.d.f كتاب 682.txt",
-   "source_catalog": "https://archive.org/details/0738p.d.f682",
-   "title_source": "catalog"
-  },
-  {
    "title": "رحلات السندباد البحري",
    "author": "",
    "type": "prose",
@@ -8390,15 +6680,6 @@
    "title_source": "filename"
   },
   {
-   "title": "اصول الكلمات العامية",
-   "author": "",
-   "type": "prose",
-   "bytes": 54225,
-   "path": "prose/اصول الكلمات العامية (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "علاقات المسلمين باليهود بمغرب القرن 17.18 م",
    "author": "",
    "type": "prose",
@@ -8424,24 +6705,6 @@
    "path": "prose/جريدة الأستاذ 26 (2).txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 253",
-   "author": "",
-   "type": "prose",
-   "bytes": 46307,
-   "path": "prose/Al-Giblah 1919 - 1920 Iss 253.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_253",
-   "title_source": "catalog"
-  },
-  {
-   "title": "ﺍﻻﻤﺘﻴﺎﺯﺍﺕ ﺍﻷﺠﻨﺒﻴﺔ ﻭﺃﺜﺭﻫﺎ على ﺍﺴﺘﻘﻼل ﺍﻟﻤﻐﺭﺏ ﺍﻷﻗﺼﻰ- 1856",
-   "author": "aghiras",
-   "type": "prose",
-   "bytes": 45347,
-   "path": "prose/ﺍﻻﻤﺘﻴﺎﺯﺍﺕ ﺍﻷﺠﻨﺒﻴﺔ ﻭﺃﺜﺭﻫﺎ على ﺍﺴﺘﻘﻼل ﺍﻟﻤﻐﺭﺏ ﺍﻷﻗﺼﻰ- 1856.txt",
-   "source_catalog": "https://archive.org/details/18561912",
-   "title_source": "catalog"
   },
   {
    "title": "Al-Giblah 1919 - 1920: Iss 261",
@@ -8496,15 +6759,6 @@
    "path": "prose/نظام حماية حقوق المؤلف بالمملكة العربية السعودية (1424) (2).txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "م - العلاقات الجزائرية الإنجليزية الأولى من منظور إنجليزي 1550",
-   "author": "",
-   "type": "prose",
-   "bytes": 37403,
-   "path": "prose/م - العلاقات الجزائرية الإنجليزية الأولى من منظور إنجليزي 1550.txt",
-   "source_catalog": "https://archive.org/details/1550_20220314",
-   "title_source": "catalog"
   },
   {
    "title": "زراعة الواحة في وسط وشرق شبه الجزيرة العربية - ج. هـ. ستيفنس - ترجمة د. زين الدين عبد المقصود - سنة 1 - عدد 1",
@@ -8687,15 +6941,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "Al-Giblah 1919 - 1920: Iss 320",
-   "author": "",
-   "type": "prose",
-   "bytes": 11267,
-   "path": "prose/Al-Giblah 1919 - 1920 Iss 320.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_320",
-   "title_source": "catalog"
-  },
-  {
    "title": "بيان أول نوفمبر 1954",
    "author": "",
    "type": "prose",
@@ -8730,15 +6975,6 @@
    "path": "prose/درس أوربا من نهاية الحرب العالمية الأولى الى أزمة 1929اكرام دحمة.txt",
    "source_catalog": "https://archive.org/details/1929_20200402",
    "title_source": "catalog"
-  },
-  {
-   "title": "فهرس المجلد",
-   "author": "",
-   "type": "prose",
-   "bytes": 5397,
-   "path": "prose/فهرس المجلد.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   }
  ],
  "count": 971,
